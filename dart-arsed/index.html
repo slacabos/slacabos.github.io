@@ -3,63 +3,88 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Dart-Arsed · a roguelike about pub darts</title>
-  <meta name="description" content="Dart-Arsed: a roguelike about pub darts for iPhone, iPad and Mac. A season in the pub league. Eight weeks. Mind the Rivals.">
-  <meta name="theme-color" content="#0b0806">
+  <title>Dart-Arsed</title>
+  <meta name="description" content="Dart-Arsed: a roguelike about pub darts for iPhone, iPad and Mac. Play a season in the pub league, stock up at the Bar, and beat the Rivals.">
+  <meta name="theme-color" content="#c8302a">
   <link rel="icon" href="/dart-arsed/icon.png">
   <link rel="apple-touch-icon" href="/dart-arsed/icon.png">
-  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/dart-arsed/dart.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="/">slacabos<span> · apps</span></a>
-    <nav>
-      <a href="#support">Support</a>
-      <a href="/dart-arsed/privacy/">Privacy</a>
-    </nav>
+  <header class="hero band">
+    <div class="wrap">
+      <div class="bar">
+        <a href="/">← All apps</a>
+        <nav>
+          <a href="#support">Support</a>
+          <a href="/dart-arsed/privacy/">Privacy</a>
+        </nav>
+      </div>
+      <div class="split">
+        <div>
+          <div class="name">
+            <img src="/dart-arsed/icon.png" alt="">
+            <h1>Dart-Arsed</h1>
+          </div>
+          <p class="pitch">A roguelike about pub darts. Play a season in the pub league, beat each week's targets, and spend your winnings at the Bar on darts, drinks and dodgy regulars who bend the rules in your favour.</p>
+          <span class="soon">Coming to the App Store</span>
+        </div>
+        <div class="frame"><img src="/dart-arsed/shots/title.jpg" width="1600" height="736" alt="Title screen: the Dart-Arsed neon sign hanging in a pub, next to a dartboard under a lamp"></div>
+      </div>
+    </div>
   </header>
 
   <main>
-    <div class="hero">
-      <div class="icon big"><img src="/dart-arsed/icon.png" alt="Dart-Arsed app icon: a neon pint and dart"></div>
-      <div>
-        <h1 class="title">Dart-Arsed</h1>
-        <p class="tagline">A season in the pub league. Eight weeks. Mind the Rivals.</p>
-        <span class="badge">Coming soon to the App Store</span>
+    <section class="screens band">
+      <div class="wrap">
+        <h2>A season in eight weeks</h2>
+        <p class="intro">Every week has a warm-up, a league game and a Rival. Hit the target score in the turns you have, or the season's over. Lose and you start again, keeping your Reputation to unlock new gear.</p>
+        <div class="grid">
+          <figure>
+            <div class="frame"><img src="/dart-arsed/shots/week.jpg" width="1100" height="506" loading="lazy" alt="Week 1: a warm-up, a league game and a Rival called Cricket Clive, each with a target score"></div>
+            <figcaption>Pick your game. <b>Skip one</b> for a free drink.</figcaption>
+          </figure>
+          <figure>
+            <div class="frame"><img src="/dart-arsed/shots/board.jpg" width="1100" height="506" loading="lazy" alt="At the board: the score panel, three darts' scores and 200 × 16 = 3200"></div>
+            <figcaption>Aim, draw back, let go. Points <b>×</b> Mult.</figcaption>
+          </figure>
+          <figure>
+            <div class="frame"><img src="/dart-arsed/shots/bar.jpg" width="1100" height="506" loading="lazy" alt="The Bar: cards for a Patron, flights, a drink and a pack, with prices"></div>
+            <figcaption>Spend your winnings at <b>the Bar</b>.</figcaption>
+          </figure>
+          <figure>
+            <div class="frame"><img src="/dart-arsed/shots/rival.jpg" width="1100" height="506" loading="lazy" alt="League final: The Champion, with two Rivals' rules on cards"></div>
+            <figcaption>Rivals bring <b>their own rules</b>.</figcaption>
+          </figure>
+        </div>
+        <ul class="facts">
+          <li>iPhone, iPad and Mac</li>
+          <li>Plays offline</li>
+          <li>No ads, no accounts, no tracking</li>
+        </ul>
       </div>
-    </div>
+    </section>
 
-    <h2>About</h2>
-    <p>Dart-Arsed is a roguelike about pub darts. Throw your way through a season in a grimy pub league, beat each week's score targets, and build a winning set at the Bar between games. Lose, and you start a new season a little wiser, with your Reputation and Trophy Cabinet intact.</p>
+    <section class="support band" id="support">
+      <div class="wrap">
+        <h2>Support</h2>
+        <p>Found a bug, stuck on something, or got an idea? Open an issue on GitHub and I'll get back to you. Say which device you play on and what happened just before.</p>
+        <a class="button" href="https://github.com/slacabos/slacabos.github.io/issues/new?title=Dart-Arsed%3A%20">Report a problem</a>
 
-    <ul class="features">
-      <li>Aim, draw back and let fly: a throw that takes nerve, not luck.</li>
-      <li>Stock up at the Bar with odd darts, flights, drinks and Patrons who change how every dart scores.</li>
-      <li>Face Rivals who bring their own rules, from Round the Clock to Minefield.</li>
-      <li>Play on strange boards: Quadro, Yorkshire, Log-End, Fives and more.</li>
-      <li>Earn Reputation to unlock new darts, flights and kits, and fill your Trophy Cabinet.</li>
-      <li>Original music on the pub jukebox.</li>
-      <li>No ads, no accounts, no tracking. Plays offline.</li>
-    </ul>
+        <h3>Your saves</h3>
+        <p>Seasons, unlocks and settings are saved on your device only. Deleting the app deletes them.</p>
 
-    <p>For iPhone, iPad and Mac.</p>
-
-    <h2 id="support">Support</h2>
-    <p>Found a bug, stuck on something, or have an idea? Open an issue on GitHub and I'll get back to you:</p>
-    <div class="links">
-      <a class="button" href="https://github.com/slacabos/slacabos.github.io/issues/new?title=Dart-Arsed%3A%20">Report a problem or ask a question</a>
-    </div>
-    <p>It helps to say which device you're playing on and what happened just before the problem.</p>
-
-    <h3>Your saves</h3>
-    <p>Your seasons, unlocks and settings are saved on your device only. Deleting the app deletes them, so keep it installed if you want to keep your progress.</p>
-
-    <h2>Privacy</h2>
-    <p>Dart-Arsed collects no data at all. Read the full <a href="/dart-arsed/privacy/">privacy policy</a>.</p>
+        <h3>Privacy</h3>
+        <p>Dart-Arsed collects no data at all. Read the <a href="/dart-arsed/privacy/">privacy policy</a>.</p>
+      </div>
+    </section>
   </main>
 
-  <footer class="site-footer">
-    <a href="/">All apps</a> · <a href="/dart-arsed/privacy/">Dart-Arsed privacy policy</a>
+  <footer>
+    <div class="wrap">
+      <a href="/">Apps by slacabos</a>
+      <a href="/dart-arsed/privacy/">Privacy policy</a>
+    </div>
   </footer>
 </body>
 </html>

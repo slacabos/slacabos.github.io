@@ -1,0 +1,168 @@
+/* Dart-Arsed's own page, in the game's pub look: dartboard red, board cream, ink black, chalk-slate green.
+   The home page and privacy pages use the neutral /style.css shared by every app. */
+@font-face { font-family: "Alfa Slab One"; src: url("/fonts/alfa-slab-one-latin-400-normal.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Fredoka"; src: url("/fonts/fredoka-latin-500-normal.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Fredoka"; src: url("/fonts/fredoka-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Caveat Brush"; src: url("/fonts/caveat-brush-latin-400-normal.woff2") format("woff2"); font-display: swap; }
+
+:root {
+  color-scheme: light;
+  --red: #c8302a;
+  --cream: #f3e2b4;
+  --ink: #150f0a;
+  --slate: #23362a;
+  --chalk: #eef0e6;
+  --gold: #f0bf55;
+}
+
+* { box-sizing: border-box; min-width: 0; }
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font: 500 17px/1.55 "Fredoka", -apple-system, system-ui, sans-serif;
+  -webkit-text-size-adjust: 100%;
+  overflow-x: clip;
+}
+
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; }
+
+.band {
+  padding-block: clamp(32px, 5vw, 72px);
+  padding-inline: max(5vw, 18px);
+}
+.wrap { max-width: 1180px; margin: 0 auto; }
+
+/* Top bar and hero, on dartboard red */
+.hero { background: var(--red); color: var(--cream); padding-top: 18px; }
+
+.bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  font-weight: 600;
+  margin-bottom: clamp(28px, 5vw, 64px);
+}
+.bar a { text-decoration: none; }
+.bar a:hover { text-decoration: underline; }
+.bar nav { display: flex; gap: 20px; }
+
+.hero .split {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: clamp(28px, 4vw, 56px);
+  align-items: center;
+}
+
+.name { display: flex; flex-direction: column; align-items: flex-start; gap: 18px; margin-bottom: 20px; }
+.name img {
+  width: 76px; height: 76px;
+  border-radius: 17px;
+  background: #462128;
+  border: 3px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+}
+
+h1, h2 {
+  font-family: "Alfa Slab One", Georgia, serif;
+  font-weight: 400;
+  line-height: 1.05;
+  margin: 0;
+}
+h1 { font-size: clamp(40px, 6vw, 76px); white-space: nowrap; color: var(--cream); text-shadow: 4px 4px 0 var(--ink); }
+h2 { font-size: clamp(32px, 4.4vw, 48px); margin-bottom: 18px; }
+
+.pitch { font-size: clamp(18px, 2vw, 21px); line-height: 1.45; max-width: 26em; margin: 0 0 24px; }
+.soon {
+  display: inline-block;
+  font-weight: 600;
+  color: var(--ink);
+  background: var(--gold);
+  padding: 8px 14px;
+  border: 3px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+}
+
+/* A screenshot in an inked frame */
+.frame {
+  border: 4px solid var(--ink);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 8px 8px 0 var(--ink);
+  background: var(--ink);
+}
+.hero .frame { transform: rotate(1.5deg); }
+
+/* Screens, on cream */
+.screens .intro { font-size: 19px; max-width: 34em; margin: 0 0 36px; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(28px, 4vw, 48px) clamp(20px, 3vw, 40px);
+}
+figure { margin: 0; }
+figcaption {
+  font-family: "Caveat Brush", "Fredoka", cursive;
+  font-size: clamp(22px, 2.4vw, 27px);
+  line-height: 1.2;
+  margin-top: 16px;
+}
+figcaption b { color: var(--red); font-weight: 400; }
+.grid figure:nth-child(odd) .frame { transform: rotate(-0.8deg); }
+.grid figure:nth-child(even) .frame { transform: rotate(0.8deg); }
+
+.facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 28px;
+  margin: 48px 0 0;
+  padding: 20px 0 0;
+  border-top: 3px solid var(--ink);
+  list-style: none;
+  font-weight: 600;
+}
+
+/* Support, on a chalk slate */
+.support { background: var(--slate); color: var(--chalk); }
+.support .wrap { max-width: 760px; }
+.support h2 { font-family: "Caveat Brush", "Fredoka", cursive; font-size: clamp(44px, 6vw, 64px); }
+.support h3 { font-family: "Caveat Brush", "Fredoka", cursive; font-weight: 400; font-size: 30px; margin: 36px 0 4px; }
+.support p { max-width: 36em; }
+.support a { color: var(--gold); }
+
+.button {
+  display: inline-block;
+  margin: 8px 0 4px;
+  padding: 12px 20px;
+  background: var(--gold);
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: none;
+  border: 3px solid var(--ink);
+  border-radius: 10px;
+  box-shadow: 0 5px 0 var(--ink);
+}
+.support a.button { color: var(--ink); }
+.button:hover { transform: translateY(2px); box-shadow: 0 3px 0 var(--ink); }
+.button:focus-visible { outline: 3px solid var(--chalk); outline-offset: 3px; }
+
+footer {
+  background: var(--ink);
+  color: var(--cream);
+  padding: 22px max(5vw, 18px);
+  font-size: 15px;
+}
+footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+
+@media (max-width: 760px) {
+  .hero .split, .grid { grid-template-columns: minmax(0, 1fr); }
+  .hero .frame { transform: rotate(1deg); }
+  .frame { box-shadow: 6px 6px 0 var(--ink); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button:hover { transform: none; }
+}
