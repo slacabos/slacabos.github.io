@@ -7,6 +7,8 @@ Plain HTML and CSS, no build step: edit a file, push to `main`, and Pages publis
 | Page | URL |
 | --- | --- |
 | Home (list of apps) | https://slacabos.github.io/ |
+| Selas | https://slacabos.github.io/selas/ |
+| Selas privacy | https://slacabos.github.io/selas/privacy/ |
 | Dart-Arsed (marketing + support) | https://slacabos.github.io/dart-arsed/ |
 | Dart-Arsed privacy policy | https://slacabos.github.io/dart-arsed/privacy/ |
 | Website privacy | https://slacabos.github.io/privacy/ |

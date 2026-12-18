@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Selas — Expressive synthesizer for Mac</title>
+  <meta name="description" content="Listen to Selas, a six-layer synthesizer for Mac with 1,500 presets, per-note expression and an AUv3 instrument for Logic Pro.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#100f14">
+  <meta property="og:title" content="Selas — Expressive synthesizer for Mac">
+  <meta property="og:image" content="https://slacabos.github.io/selas/shots/expression.png">
+  <link rel="canonical" href="https://slacabos.github.io/selas/">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="selas.css?v=1">
+  <script defer src="peaks.js"></script>
+  <script defer src="selas.js?v=1"></script>
+</head>
+<body>
+<header>
+  <a class="brand" href="#top"><img src="icon.png" alt="" width="42" height="42">Selas</a>
+  <nav aria-label="Selas"><a href="#listen">Listen</a><a href="#instrument">Instrument</a><a href="#support">Support</a></nav>
+  <a class="guide" href="https://github.com/slacabos/selas-releases">Player guide ↗</a>
+</header>
+<main id="top">
+  <section class="hero">
+    <canvas id="silk" aria-hidden="true"></canvas>
+    <h1>Selas</h1>
+    <p>An expressive synthesizer for Mac.</p>
+    <div class="actions">
+      <a class="download" href="https://github.com/slacabos/selas-releases/releases/latest/download/Selas.dmg"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v11m-4-4 4 4 4-4M3 14v3h14v-3"/></svg>Download for Mac</a>
+      <a class="demo" href="#listen"><i class="play"></i><span>Play demo</span></a>
+    </div>
+    <small>macOS 15+ <b>·</b> Standalone &amp; AUv3 <b>·</b> Intel &amp; Apple silicon</small>
+    <a class="screen" href="shots/expression.png" aria-label="View the full Selas interface"><img src="shots/expression.png" width="2000" height="1320" alt="A held note in Selas, with three wavetables, a live waveform and five expression curves"></a>
+  </section>
+  <section id="listen" class="section">
+    <div class="intro"><div><em>Listen</em><h2>Inside the sound</h2></div>
+    <p>One instance of Selas plays <i>Under the Door</i>. Listen for the filter opening around 0:34, then for the softer attack as the last notes fall away.</p></div>
+    <audio preload="none"></audio>
+    <div class="tracks">
+      <a class="track" href="audio/under-the-door.mp3"><i class="play"></i><strong>Under the Door</strong><span>Performance</span><time>0:59</time></a>
+      <a class="track" href="audio/pads.mp3"><i class="play"></i><strong>Pads</strong><span>Factory sounds</span><time>0:15</time></a>
+      <a class="track" href="audio/leads.mp3"><i class="play"></i><strong>Leads</strong><span>Factory sounds</span><time>0:15</time></a>
+      <a class="track" href="audio/ensembles.mp3"><i class="play"></i><strong>Ensembles</strong><span>Factory sounds</span><time>0:22</time></a>
+    </div>
+    <p role="status"></p>
+  </section>
+  <section id="instrument" class="section">
+    <em>Per-note expression</em>
+    <h2>Five ways to shape a note</h2>
+    <p>Hold a chord and bend just the top note. With an MPE controller, each finger can take a different path. Try moving across the curves below to see how Selas maps a gesture to a response.</p>
+    <div class="curves">
+      <div><strong>Strike</strong><p>How hard you hit the key.</p></div>
+      <div><strong>Glide</strong><p>Bend left or right from the centre.</p></div>
+      <div><strong>Slide</strong><p>Move along a key to change its tone.</p></div>
+      <div><strong>Press</strong><p>Lean into a held note.</p></div>
+      <div><strong>Lift</strong><p>Shape the release as you let go.</p></div>
+    </div>
+    <p>A regular MIDI keyboard works too. Choose a Standard sound, or try Glide and Slide with your mouse on the 88-key virtual keyboard.</p>
+  </section>
+  <section class="section split">
+    <div><em>The library</em><h2>Play before you pick</h2>
+    <p>Browse 1,500 Standard and MPE presets with the keyboard still in reach. Every sound has three named controls to try as you play.</p>
+    <p>Search for <strong>Mandolin</strong>. Tap for a single pluck, hold for tremolo, then press deeper or raise the mod wheel to speed up the pick.</p>
+    <a href="https://github.com/slacabos/selas-releases/blob/main/docs/PRESETS.md">Explore the library ↗</a></div>
+    <a class="screen" href="shots/sounds.png"><img fetchpriority="low" src="shots/sounds.png" width="1500" height="990" alt="The Selas browser with Shout Chorus selected and its three brass controls"></a>
+  </section>
+  <section class="section duo">
+    <div><em>Sound design</em><h2>Six layers, one keyboard</h2>
+    <p>Mix wavetables, noise, samples and grains. Drop in a WAV, then switch from sampler to granular with the same keyboard mapping. Keep the first version on A and experiment on B.</p>
+    <a href="https://github.com/slacabos/selas-releases/blob/main/docs/SAMPLES.md">Work with samples ↗</a></div>
+    <div><em>Local MCP control</em><h2>Play with an assistant</h2>
+    <p>Ask a paired assistant to loop a bass line, follow your tempo and change the ending on the next bar. Take over a knob as you play. Access stays off until you enable it and approve a connection.</p>
+    <a href="https://github.com/slacabos/selas-releases/blob/main/docs/MCP-SETUP.md">Set up MCP ↗</a></div>
+  </section>
+  <section class="section" id="support">
+    <em>Support</em><h2>Getting started</h2>
+    <details open><summary>How do I install Selas?</summary><p><a href="https://github.com/slacabos/selas-releases/releases/latest/download/Selas.dmg">Download the disk image</a>, open it and drag Selas to Applications. Open Selas once before starting your music software. The app is signed and notarised for Macs running macOS 15 or later.</p></details>
+    <details><summary>Where is Selas in Logic Pro?</summary><p>Create a software instrument track. In the instrument slot, choose AU Instruments → slacabos → Selas. The Audio Unit shares your preset library with the standalone app.</p></details>
+    <details><summary>Where can I get help or report a problem?</summary><p>Check the <a href="https://github.com/slacabos/selas-releases">player guide</a> or <a href="https://github.com/slacabos/selas-releases/issues">open an issue</a> with your macOS version, host and steps to reproduce. Reports are public, so leave out personal details.</p></details>
+  </section>
+</main>
+<footer><a href="/">Apps by slacabos</a><a href="https://github.com/slacabos/selas-releases/releases">Releases ↗</a><a href="privacy/">App privacy</a><a href="/privacy/">Website privacy</a></footer>
+</body>
+</html>
